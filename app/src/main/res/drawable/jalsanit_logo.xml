@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Dark Shield Background -->
+    <path
+        android:fillColor="#0D1B2A"
+        android:pathData="M100,10 L170,25 C170,25 175,90 155,130 C135,170 100,190 100,190 C100,190 65,170 45,130 C25,90 30,25 30,25 Z" />
+
+    <!-- Cyan Glowing Outer Shield Border -->
+    <path
+        android:strokeColor="#18E0B8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M100,15 L165,29 C165,29 170,88 150,126 C131,164 100,183 100,183 C100,183 69,164 50,126 C30,88 35,29 35,29 Z" />
+
+    <!-- Luminous Water Droplet inside Shield -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M100,50 C100,50 68,90 68,115 C68,132.5 82.5,147 100,147 C117.5,147 132,132.5 132,115 C132,90 100,50 100,50 Z" />
+
+    <path
+        android:fillColor="#80D8FF"
+        android:pathData="M100,68 C100,68 76,100 76,115 C76,128 86.8,138 100,138 C113.2,138 124,128 124,115 C124,100 100,68 100,68 Z" />
+
+    <!-- Droplet Sparkle/Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M88,103 C84,107 84,113 87,117 C89,119 91,118 90,115 C88,110 89,106 91,103 C92,101 89,100 88,103 Z" />
+
+    <!-- Glow details -->
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="2"
+        android:pathData="M100,20 L158,32" />
+
+</vector>
