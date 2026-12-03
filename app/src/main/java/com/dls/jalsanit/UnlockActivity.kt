@@ -27,11 +27,11 @@ class UnlockActivity : AppCompatActivity() {
 
         val activeCooldown = securityEngine.remainingCooldownSeconds()
         if (activeCooldown > 0L) {
-            binding.tvUnlockStatus.text = activeCooldown.toString()
+            binding.tvUnlockStatus.text = "Cooldown: ${activeCooldown}s"
         }
 
         binding.btnUnlock.setOnClickListener {
-            val enteredPin = binding.etUnlockPin.text?.toString().orEmpty()
+            val enteredPin = binding.etUnlockPin.text?.toString()?.trim().orEmpty()
             when (val result = securityEngine.verifyPin(enteredPin)) {
                 is SecurityEngine.UnlockResult.Unlocked -> {
                     val intent = Intent(this, MainActivity::class.java)
@@ -40,10 +40,10 @@ class UnlockActivity : AppCompatActivity() {
                     finish()
                 }
                 is SecurityEngine.UnlockResult.Failed -> {
-                    binding.tvUnlockStatus.text = result.attemptsLeftBeforeCooldown.toString()
+                    binding.tvUnlockStatus.text = "Attempts left: ${result.attemptsLeftBeforeCooldown}"
                 }
                 is SecurityEngine.UnlockResult.CooldownActive -> {
-                    binding.tvUnlockStatus.text = result.secondsRemaining.toString()
+                    binding.tvUnlockStatus.text = "Wait ${result.secondsRemaining}s"
                 }
             }
         }
