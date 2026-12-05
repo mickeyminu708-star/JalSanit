@@ -23,7 +23,7 @@ class UnlockActivity : AppCompatActivity() {
         binding = ActivityUnlockBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.tvUnlockAnonId.text = securityEngine.getAnonymousId()
+        binding.tvUnlockAnonId.text = "ID: ${securityEngine.getAnonymousId()}"
 
         val activeCooldown = securityEngine.remainingCooldownSeconds()
         if (activeCooldown > 0L) {
@@ -50,6 +50,6 @@ class UnlockActivity : AppCompatActivity() {
     }
 
     companion object {
-        const val EXTRA_USED_BACKUP_PIN = "used_backup_pin"
+        const val EXTRA_USED_BACKUP_PIN = "extra_used_backup_pin"
     }
 }
